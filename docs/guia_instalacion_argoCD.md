@@ -220,15 +220,16 @@ kubectl get nodes
 
 ## 5. Despliegue del repositorio de ejemplo y comprobación final
 
-Una vez que Argo CD esté corriendo en tu clúster (`kind`, `k3s` o `k8s`), clona o haz *fork* del repositorio de microservicios, verifica que `argocd/app-microservicios.yaml` apunta a tu repositorio y rama (`main`), y aplica la aplicación:
+Una vez que Argo CD esté corriendo en tu clúster (`kind`, `k3s` o `k8s`), haz **fork** del repositorio base (`https://github.com/jcilleror/aos-argoCD`) a tu propia cuenta de GitHub y clona **tu fork** en local (sustituyendo `<TU_USUARIO>` por tu usuario de GitHub):
 
 ```bash
-git clone https://github.com/jcilleror/aos-argoCD.git
+git clone https://github.com/<TU_USUARIO>/aos-argoCD.git
 cd aos-argoCD
 kubectl apply -f argocd/app-microservicios.yaml
 kubectl get applications -n argocd
 kubectl get pods,services,configmap -n microservicios-aos
 ```
+
 
 Para comprobar uno de los microservicios de ejemplo:
 
