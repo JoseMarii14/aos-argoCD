@@ -300,8 +300,6 @@ Como Argo CD lee los manifiestos directamente desde GitHub, cada participante de
 
 ## 7. Ejercicio 4: Cambio de configuración sin tocar la imagen (`ConfigMap`)
 
-> **Sección pendiente de completar (Justo):** sustituir este bloque con los pasos definitivos y sus capturas en `docs/img/ejercicios/`.
-
 **Objetivo:** modificar un parámetro de configuración en `manifests/configmap-entorno.yaml` (`CATALOGO_MENSAJE` o `ENTORNO`) sin cambiar la imagen del contenedor y comprobar que `ms-catalogo` refleja el nuevo texto mediante `port-forward`.
 
 ### Esquema de pasos previsto
@@ -316,8 +314,6 @@ Como Argo CD lee los manifiestos directamente desde GitHub, cada participante de
 ---
 
 ## 8. Ejercicio 5: Historial de versiones y `Rollback`
-
-> **Sección pendiente de completar (Justo):** sustituir este bloque con los pasos definitivos y sus capturas en `docs/img/ejercicios/`.
 
 **Objetivo:** revisar el historial de despliegues sincronizados en Argo CD tras varios commits consecutivos y restaurar una revisión anterior.
 
